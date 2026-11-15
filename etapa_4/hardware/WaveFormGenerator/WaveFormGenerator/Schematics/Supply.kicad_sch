@@ -2686,7 +2686,7 @@
 			(uuid "d13d34ee-66a9-4d52-ad71-6aabf34114af")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR07")
 					(unit 1)
@@ -2768,7 +2768,7 @@
 			(uuid "c323654c-2cd5-40b5-8240-d374f7aba788")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C2")
 					(unit 1)
@@ -2846,7 +2846,7 @@
 			(uuid "23a832ee-7f14-498a-849f-d7522d601da5")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR04")
 					(unit 1)
@@ -2924,7 +2924,7 @@
 			(uuid "14813ce9-99f1-43c1-8ecd-8a372e5bb027")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR03")
 					(unit 1)
@@ -3003,7 +3003,7 @@
 			(uuid "f8bcc3b7-50f0-413a-98ea-0d31b3678cf6")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR02")
 					(unit 1)
@@ -3081,7 +3081,7 @@
 			(uuid "1781cfb7-16b4-4005-9565-893a6cd58302")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR01")
 					(unit 1)
@@ -3163,7 +3163,7 @@
 			(uuid "f1d140b1-0605-4562-9762-299a3c980b95")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C5")
 					(unit 1)
@@ -3249,7 +3249,7 @@
 			(uuid "c3d88864-4e36-48c3-b3ec-d44f741a14e1")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "U1")
 					(unit 1)
@@ -3335,7 +3335,7 @@
 			(uuid "e781cde3-b2de-4e4b-a30b-19107624d7ae")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "U3")
 					(unit 1)
@@ -3417,7 +3417,7 @@
 			(uuid "9f119725-7701-491f-8742-47c041ddf34e")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C1")
 					(unit 1)
@@ -3498,7 +3498,7 @@
 			(uuid "24b71872-2b95-4adf-b97d-1a7941db9ded")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C3")
 					(unit 1)
@@ -3586,7 +3586,7 @@
 			(uuid "6f4fc92e-0f7f-465b-bdc9-7883a26b085f")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "U2")
 					(unit 1)
@@ -3668,7 +3668,7 @@
 			(uuid "a525f0de-8af0-4d5f-a474-013019ad2841")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C4")
 					(unit 1)
@@ -3749,7 +3749,7 @@
 			(uuid "5753a4c5-d2b7-40cd-87a7-78dbf4d0be57")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "J1")
 					(unit 1)
@@ -3831,7 +3831,7 @@
 			(uuid "7d54fb32-a83d-4175-9b97-393333d16369")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "C6")
 					(unit 1)
@@ -3910,7 +3910,7 @@
 			(uuid "8c8c98ea-ab08-4dab-bb21-dac4d18d5920")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR05")
 					(unit 1)
@@ -3989,7 +3989,7 @@
 			(uuid "7aa65e8e-52c0-4f29-8dae-0f4efa4ec6bb")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#FLG03")
 					(unit 1)
@@ -4068,7 +4068,7 @@
 			(uuid "aacee1ef-ac85-4fa7-b690-1a8fbae86655")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR06")
 					(unit 1)
@@ -4147,7 +4147,7 @@
 			(uuid "05394862-8b6b-44fd-b685-86ac2d0fadb5")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#FLG02")
 					(unit 1)
@@ -4226,7 +4226,7 @@
 			(uuid "4ae111f9-033b-4249-8c27-6ef101cfdf0c")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#FLG01")
 					(unit 1)
@@ -4363,7 +4363,7 @@
 			(uuid "47d58be7-58e3-472c-a75c-d81fc29c4676")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "RV1")
 					(unit 1)
@@ -4442,7 +4442,7 @@
 			(uuid "7dbcaeb1-63df-49aa-80d0-810b1ee7d4c9")
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/b622610b-c78a-4d93-85bf-f9338da477b6"
 					(reference "#PWR08")
 					(unit 1)

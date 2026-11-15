@@ -179,7 +179,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(reference "H3")
 					(unit 1)
@@ -255,7 +255,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(reference "H1")
 					(unit 1)
@@ -331,7 +331,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(reference "H4")
 					(unit 1)
@@ -407,7 +407,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(reference "H2")
 					(unit 1)
@@ -455,7 +455,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "4")
 				)
@@ -502,7 +502,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "7")
 				)
@@ -549,7 +549,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "3")
 				)
@@ -596,7 +596,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "2")
 				)
@@ -643,7 +643,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "6")
 				)
@@ -690,7 +690,7 @@
 			)
 		)
 		(instances
-			(project "GeradorDeOnda"
+			(project "WaveFormGenerator"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8"
 					(page "5")
 				)

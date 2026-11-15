@@ -525,7 +525,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "GeradorDeOnda.kicad_pro",
+    "filename": "WaveFormGenerator.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -563,7 +563,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "GeradorDeOnda.step",
+      "step": "WaveFormGenerator.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -735,7 +735,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "GeradorDeOnda.kicad_sch",
+        "filename": "WaveFormGenerator.kicad_sch",
         "name": "WaveFormGenerator",
         "uuid": "7a876181-a992-4245-9ac5-0174897dceb8"
       }

@@ -5612,7 +5612,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 -0 -0)
+				(xyz -90 0 0)
 			)
 		)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x08_P2.54mm_Vertical.step"
@@ -5623,7 +5623,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x17_P2.54mm_Vertical.step"
@@ -5634,7 +5634,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x10_P2.54mm_Vertical.step"
@@ -5645,7 +5645,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x15_P2.54mm_Vertical.step"
@@ -5656,7 +5656,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 		(model "${KIPRJMOD}/Components/3DModel/2.4TFT_Module.step"
@@ -5667,7 +5667,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -8449,7 +8449,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/1a34c490-88c3-4304-ad28-7afaf93260c7")
 		(sheetname "/")
-		(sheetfile "GeradorDeOnda.kicad_sch")
+		(sheetfile "WaveFormGenerator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9449,7 +9449,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/7083a46c-9405-47f3-8af7-43ec106f4aec")
 		(sheetname "/")
-		(sheetfile "GeradorDeOnda.kicad_sch")
+		(sheetfile "WaveFormGenerator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9958,7 +9958,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/e737d736-23ee-46eb-8a99-924307854813")
 		(sheetname "/")
-		(sheetfile "GeradorDeOnda.kicad_sch")
+		(sheetfile "WaveFormGenerator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -12372,7 +12372,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/d51272dd-3cf8-40a4-b59b-51314c100b0c")
 		(sheetname "/")
-		(sheetfile "GeradorDeOnda.kicad_sch")
+		(sheetfile "WaveFormGenerator.kicad_sch")
 		(units
 			(unit
 				(name "A")
