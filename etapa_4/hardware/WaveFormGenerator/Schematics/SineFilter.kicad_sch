@@ -1592,30 +1592,6 @@
 		(color 0 0 0 0)
 		(uuid "f5c87864-af43-4de4-9982-312ddcf22bac")
 	)
-	(no_connect
-		(at 77.47 110.49)
-		(uuid "412fc36a-afb5-4b70-bf64-75209948e264")
-	)
-	(no_connect
-		(at 92.71 107.95)
-		(uuid "7b49465d-0067-43c9-b345-1979dc81cf38")
-	)
-	(no_connect
-		(at 41.91 105.41)
-		(uuid "9cc6adca-f371-4523-9259-c3da71023e8d")
-	)
-	(no_connect
-		(at 41.91 110.49)
-		(uuid "e0b28e9e-9ecf-4fbc-82c0-024c5924290f")
-	)
-	(no_connect
-		(at 77.47 105.41)
-		(uuid "e5310593-73be-4082-b688-a44bef6cccae")
-	)
-	(no_connect
-		(at 57.15 107.95)
-		(uuid "ef28d4b7-0a80-4eff-a4eb-9ec894fe2e4f")
-	)
 	(wire
 		(pts
 			(xy 58.42 66.04) (xy 58.42 55.88)
@@ -1625,6 +1601,36 @@
 			(type default)
 		)
 		(uuid "0557cdb7-5720-4787-8d07-027ba3285711")
+	)
+	(wire
+		(pts
+			(xy 39.37 105.41) (xy 39.37 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd25ac5-1bae-4f74-bff2-37afc0cc449f")
+	)
+	(wire
+		(pts
+			(xy 95.25 107.95) (xy 92.71 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f1b0250-e8e2-439e-9f4e-5f30e9c4b262")
+	)
+	(wire
+		(pts
+			(xy 59.69 96.52) (xy 59.69 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24fb5c5a-735c-442b-998a-7752df31728b")
 	)
 	(wire
 		(pts
@@ -1708,6 +1714,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 113.03) (xy 39.37 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe46da3-d381-49d7-a220-518df21e95cf")
+	)
+	(wire
+		(pts
 			(xy 125.73 55.88) (xy 128.27 55.88)
 		)
 		(stroke
@@ -1758,6 +1774,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 107.95) (xy 57.15 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d52fbd-7fb0-4673-a332-fc456456ae7d")
+	)
+	(wire
+		(pts
 			(xy 153.67 52.07) (xy 153.67 54.61)
 		)
 		(stroke
@@ -1768,6 +1794,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 110.49) (xy 77.47 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9882210f-fd17-4574-ac28-f0fa1c69675b")
+	)
+	(wire
+		(pts
 			(xy 158.75 57.15) (xy 158.75 54.61)
 		)
 		(stroke
@@ -1775,6 +1811,26 @@
 			(type default)
 		)
 		(uuid "99b72aa6-2a55-4a8f-a306-1bbc7ae97182")
+	)
+	(wire
+		(pts
+			(xy 39.37 110.49) (xy 41.91 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b221664-b8e9-4e03-955e-03df8baafa53")
+	)
+	(wire
+		(pts
+			(xy 74.93 113.03) (xy 74.93 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dd05597-3d96-45d7-b613-a40d06fc67a0")
 	)
 	(wire
 		(pts
@@ -1795,6 +1851,16 @@
 			(type default)
 		)
 		(uuid "a4d26f09-d97f-433a-ad31-a10894fa2a6d")
+	)
+	(wire
+		(pts
+			(xy 74.93 105.41) (xy 77.47 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6e1111c-ae79-4d43-8549-edce9bc5df01")
 	)
 	(wire
 		(pts
@@ -1858,6 +1924,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 96.52) (xy 95.25 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c02a6f41-14eb-41fb-9f86-248a3b713ea8")
+	)
+	(wire
+		(pts
 			(xy 110.49 35.56) (xy 91.44 35.56)
 		)
 		(stroke
@@ -1895,6 +1971,36 @@
 			(type default)
 		)
 		(uuid "d2130b0b-c562-46dd-b35d-4134d5fedaeb")
+	)
+	(wire
+		(pts
+			(xy 74.93 96.52) (xy 95.25 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d339111a-6fc2-4ecf-b98b-f252293ca044")
+	)
+	(wire
+		(pts
+			(xy 39.37 105.41) (xy 41.91 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8149b93-9680-4022-95d9-beaa3a695277")
+	)
+	(wire
+		(pts
+			(xy 39.37 96.52) (xy 59.69 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3729f4-af4f-4360-9ddf-56b694913dae")
 	)
 	(wire
 		(pts
@@ -1965,6 +2071,16 @@
 			(type default)
 		)
 		(uuid "ec4c6c3c-9197-40d7-b6ef-264529a693d0")
+	)
+	(wire
+		(pts
+			(xy 74.93 105.41) (xy 74.93 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed9b2f6c-4a70-4cca-919d-18e44968f5e3")
 	)
 	(wire
 		(pts
@@ -2338,6 +2454,164 @@
 			(project "GeradorDeOnda"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/7c50e520-103a-4a33-a631-baf661b59ffb"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17db67e6-b2a3-4a94-b3c8-1e69d10d9675")
+		(property "Reference" "#PWR022"
+			(at 74.93 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06082791-a32c-4877-91af-2e05b3db2114")
+		)
+		(instances
+			(project "GeradorDeOnda"
+				(path "/7a876181-a992-4245-9ac5-0174897dceb8/7c50e520-103a-4a33-a631-baf661b59ffb"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1f63eec1-95b7-4910-b5f8-9d09f7ab63d5")
+		(property "Reference" "#PWR021"
+			(at 39.37 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "27bf9ae4-e694-4968-90ec-9f9d1bc60bbe")
+		)
+		(instances
+			(project "GeradorDeOnda"
+				(path "/7a876181-a992-4245-9ac5-0174897dceb8/7c50e520-103a-4a33-a631-baf661b59ffb"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)

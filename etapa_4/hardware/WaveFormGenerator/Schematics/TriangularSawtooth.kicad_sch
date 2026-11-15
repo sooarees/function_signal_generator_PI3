@@ -2771,24 +2771,8 @@
 		(uuid "fae7870c-c037-4925-b068-68f89d9892e2")
 	)
 	(no_connect
-		(at 208.28 154.94)
-		(uuid "122f0978-f87b-443a-abb6-6fdeb9220d81")
-	)
-	(no_connect
 		(at 132.08 67.31)
 		(uuid "32fe8985-e518-4fa9-aa4d-b18fc3d1e740")
-	)
-	(no_connect
-		(at 233.68 149.86)
-		(uuid "841b2ff4-5bbd-4e24-9c7f-42dd3c7efe0b")
-	)
-	(no_connect
-		(at 208.28 149.86)
-		(uuid "a094685c-6bb9-41b3-b5f7-b847475caac1")
-	)
-	(no_connect
-		(at 248.92 152.4)
-		(uuid "a5e3b7e3-554f-4817-be96-caa3f6cfcc30")
 	)
 	(no_connect
 		(at 132.08 72.39)
@@ -2797,14 +2781,6 @@
 	(no_connect
 		(at 132.08 64.77)
 		(uuid "b2c6fb4a-575d-48e6-b42b-bd472973e428")
-	)
-	(no_connect
-		(at 233.68 154.94)
-		(uuid "b8db35e2-4fcf-485a-a2f1-e59178683409")
-	)
-	(no_connect
-		(at 223.52 152.4)
-		(uuid "c0c30afd-cdd9-4a79-b555-6fb58d46727c")
 	)
 	(no_connect
 		(at 132.08 69.85)
@@ -2992,6 +2968,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 154.94) (xy 233.68 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22f886d4-9960-4d93-9f91-94239682aac6")
+	)
+	(wire
+		(pts
 			(xy 55.88 80.01) (xy 50.8 80.01)
 		)
 		(stroke
@@ -3009,6 +2995,36 @@
 			(type default)
 		)
 		(uuid "24eff207-7c6e-4f7d-accc-c190b1413857")
+	)
+	(wire
+		(pts
+			(xy 231.14 140.97) (xy 251.46 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25895b65-dbc7-4092-8f76-7406f1aae258")
+	)
+	(wire
+		(pts
+			(xy 251.46 152.4) (xy 248.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e23967-828a-40be-a516-6459a2fd7c9f")
+	)
+	(wire
+		(pts
+			(xy 231.14 149.86) (xy 233.68 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a8d5bbe-f1ed-4c4c-b13e-1b528f84942e")
 	)
 	(wire
 		(pts
@@ -3182,6 +3198,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 149.86) (xy 208.28 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "455205ff-68b0-4857-9338-c84cb27a4aea")
+	)
+	(wire
+		(pts
 			(xy 101.6 87.63) (xy 109.22 87.63)
 		)
 		(stroke
@@ -3342,6 +3368,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 140.97) (xy 251.46 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6db39d26-9636-49ec-8be8-7b87ef076f21")
+	)
+	(wire
+		(pts
 			(xy 129.54 54.61) (xy 132.08 54.61)
 		)
 		(stroke
@@ -3422,6 +3458,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 152.4) (xy 223.52 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83190d4d-d21f-434f-a121-1a64a4ceeecd")
+	)
+	(wire
+		(pts
 			(xy 111.76 57.15) (xy 111.76 54.61)
 		)
 		(stroke
@@ -3492,6 +3538,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 154.94) (xy 208.28 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a040d812-6772-4fa8-9ade-27e6552d45fa")
+	)
+	(wire
+		(pts
 			(xy 88.9 102.87) (xy 83.82 102.87)
 		)
 		(stroke
@@ -3522,6 +3578,26 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 140.97) (xy 226.06 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab4068cf-4c0e-4fdf-b4f5-bf3f1fb7d8bf")
+	)
+	(wire
+		(pts
+			(xy 231.14 149.86) (xy 231.14 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad67376d-3cd6-4060-b2e7-c926436e224a")
+	)
+	(wire
+		(pts
 			(xy 233.68 83.82) (xy 228.6 83.82)
 		)
 		(stroke
@@ -3529,6 +3605,16 @@
 			(type default)
 		)
 		(uuid "ae4e0b27-f45e-458f-9b02-8456352c0ba1")
+	)
+	(wire
+		(pts
+			(xy 205.74 157.48) (xy 205.74 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7a8754-f757-4f38-a8a3-e13a7c40acf4")
 	)
 	(wire
 		(pts
@@ -3652,6 +3738,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 140.97) (xy 226.06 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0baa7b2-03dc-4fc5-8070-5b814d685955")
+	)
+	(wire
+		(pts
 			(xy 109.22 80.01) (xy 109.22 87.63)
 		)
 		(stroke
@@ -3659,6 +3755,16 @@
 			(type default)
 		)
 		(uuid "d74cb111-b0eb-47e0-b864-5a2dcfff9e8e")
+	)
+	(wire
+		(pts
+			(xy 231.14 157.48) (xy 231.14 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7db3137-ee7f-4fc3-928a-507f64af24ac")
 	)
 	(wire
 		(pts
@@ -3769,6 +3875,16 @@
 			(type default)
 		)
 		(uuid "f2a3547c-ff96-4ba5-9e93-cf33d3b518e3")
+	)
+	(wire
+		(pts
+			(xy 205.74 149.86) (xy 205.74 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3fcbea7-98f3-4d76-9297-d27f568fb608")
 	)
 	(wire
 		(pts
@@ -4375,6 +4491,85 @@
 			(project "GeradorDeOnda"
 				(path "/7a876181-a992-4245-9ac5-0174897dceb8/e2bdefbe-ca0c-422e-b65c-8017123d4d4f"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "204fb32b-f7be-4409-9c87-4fff1acb5da0")
+		(property "Reference" "#PWR074"
+			(at 205.74 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a07f5fa9-17f0-497f-887e-f095122955b5")
+		)
+		(instances
+			(project "GeradorDeOnda"
+				(path "/7a876181-a992-4245-9ac5-0174897dceb8/e2bdefbe-ca0c-422e-b65c-8017123d4d4f"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -5682,19 +5877,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b06dec0-c2a8-44b2-8f71-a40c942be9cd")
+			(uuid "6b06dec0-c2a8-44b2-8f71-a40c942be9ce")
 		)
 		(pin "2"
-			(uuid "124595fe-68ab-4363-b5f1-57c40bba8b5d")
+			(uuid "124595fe-68ab-4363-b5f1-57c40bba8b5e")
 		)
 		(pin "5"
 			(uuid "270d3ca9-cb58-4ac8-996f-22f82d8af1fa")
 		)
 		(pin "3"
-			(uuid "52ffd506-3a36-41b3-84ba-f382b20c9176")
+			(uuid "52ffd506-3a36-41b3-84ba-f382b20c9177")
 		)
 		(pin "4"
-			(uuid "c17ef212-47e3-42a4-b60e-f4cea8c3cbb0")
+			(uuid "c17ef212-47e3-42a4-b60e-f4cea8c3cbb1")
 		)
 		(pin "6"
 			(uuid "2bda9805-cefc-4672-8d23-6e2944b50596")
@@ -5703,25 +5898,25 @@
 			(uuid "bc4b67be-790a-4771-bec3-8a8557dca443")
 		)
 		(pin "8"
-			(uuid "ff53a170-fab2-4ec1-8644-11b3d2d0acfd")
+			(uuid "ff53a170-fab2-4ec1-8644-11b3d2d0acfe")
 		)
 		(pin "13"
-			(uuid "d6360274-1e12-4467-a9cb-07ad54ec33de")
+			(uuid "d6360274-1e12-4467-a9cb-07ad54ec33df")
 		)
 		(pin "10"
-			(uuid "9a1150e0-20a0-4d2f-96c9-9daed00e346c")
+			(uuid "9a1150e0-20a0-4d2f-96c9-9daed00e346d")
 		)
 		(pin "14"
-			(uuid "bf4b66cd-0666-4ce0-a8d9-b51b3107d354")
+			(uuid "bf4b66cd-0666-4ce0-a8d9-b51b3107d355")
 		)
 		(pin "12"
-			(uuid "f9de0c86-5bc8-48bb-af81-7467d4f4733e")
+			(uuid "f9de0c86-5bc8-48bb-af81-7467d4f4733f")
 		)
 		(pin "11"
-			(uuid "614390e1-bf20-4832-bff8-9114a74756d4")
+			(uuid "614390e1-bf20-4832-bff8-9114a74756d5")
 		)
 		(pin "9"
-			(uuid "8520c86c-83ba-42db-93e1-3bf42c0b29e6")
+			(uuid "8520c86c-83ba-42db-93e1-3bf42c0b29e7")
 		)
 		(instances
 			(project "GeradorDeOnda"
@@ -7121,6 +7316,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 231.14 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b5b82412-fb51-406f-b77a-a3edfd0131b0")
+		(property "Reference" "#PWR075"
+			(at 231.14 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 231.14 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "accbcd87-4da5-4093-85e8-5638d06dcfc6")
+		)
+		(instances
+			(project "GeradorDeOnda"
+				(path "/7a876181-a992-4245-9ac5-0174897dceb8/e2bdefbe-ca0c-422e-b65c-8017123d4d4f"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 59.69 95.25 90)
 		(unit 1)
@@ -7346,19 +7620,19 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b06dec0-c2a8-44b2-8f71-a40c942be9cd")
+			(uuid "6b06dec0-c2a8-44b2-8f71-a40c942be9cf")
 		)
 		(pin "2"
-			(uuid "124595fe-68ab-4363-b5f1-57c40bba8b5d")
+			(uuid "124595fe-68ab-4363-b5f1-57c40bba8b5f")
 		)
 		(pin "5"
 			(uuid "f7a3fa34-2bbe-4f49-9df9-b9924f09a337")
 		)
 		(pin "3"
-			(uuid "52ffd506-3a36-41b3-84ba-f382b20c9176")
+			(uuid "52ffd506-3a36-41b3-84ba-f382b20c9178")
 		)
 		(pin "4"
-			(uuid "c17ef212-47e3-42a4-b60e-f4cea8c3cbb0")
+			(uuid "c17ef212-47e3-42a4-b60e-f4cea8c3cbb2")
 		)
 		(pin "6"
 			(uuid "a76c9d5e-3fa8-4dec-ad59-ff09e6be1043")
@@ -7367,25 +7641,25 @@
 			(uuid "0c304005-27d0-4921-a48a-e9e15dffedc9")
 		)
 		(pin "8"
-			(uuid "ff53a170-fab2-4ec1-8644-11b3d2d0acfd")
+			(uuid "ff53a170-fab2-4ec1-8644-11b3d2d0acff")
 		)
 		(pin "13"
-			(uuid "d6360274-1e12-4467-a9cb-07ad54ec33de")
+			(uuid "d6360274-1e12-4467-a9cb-07ad54ec33e0")
 		)
 		(pin "10"
-			(uuid "9a1150e0-20a0-4d2f-96c9-9daed00e346c")
+			(uuid "9a1150e0-20a0-4d2f-96c9-9daed00e346e")
 		)
 		(pin "14"
-			(uuid "bf4b66cd-0666-4ce0-a8d9-b51b3107d354")
+			(uuid "bf4b66cd-0666-4ce0-a8d9-b51b3107d356")
 		)
 		(pin "12"
-			(uuid "f9de0c86-5bc8-48bb-af81-7467d4f4733e")
+			(uuid "f9de0c86-5bc8-48bb-af81-7467d4f47340")
 		)
 		(pin "11"
-			(uuid "614390e1-bf20-4832-bff8-9114a74756d4")
+			(uuid "614390e1-bf20-4832-bff8-9114a74756d6")
 		)
 		(pin "9"
-			(uuid "8520c86c-83ba-42db-93e1-3bf42c0b29e6")
+			(uuid "8520c86c-83ba-42db-93e1-3bf42c0b29e8")
 		)
 		(instances
 			(project "GeradorDeOnda"
