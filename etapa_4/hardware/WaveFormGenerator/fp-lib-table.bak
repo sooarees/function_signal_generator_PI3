@@ -1,4 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "NUCLEOF439ZI") (type "KiCad") (uri "${KIPRJMOD}/Components/Footprint/NUCLEOF439ZI.pretty") (options "") (descr ""))
-)

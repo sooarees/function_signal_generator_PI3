@@ -68,7 +68,7 @@
 				(start -7.62 3.81)
 				(end 7.62 -3.81)
 				(stroke
-					(width 0.508)
+					(width 0.254)
 					(type solid)
 				)
 				(fill

@@ -443,7 +443,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "SineFilter.kicad_sch"
+		(property "Sheetfile" "Schematics/SineFilter.kicad_sch"
 			(at 15.24 86.9446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -490,7 +490,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Offset_Amplifier.kicad_sch"
+		(property "Sheetfile" "Schematics/Offset_Amplifier.kicad_sch"
 			(at 15.24 137.7446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -537,7 +537,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "MCU.kicad_sch"
+		(property "Sheetfile" "Schematics/MCU.kicad_sch"
 			(at 15.24 61.5446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -584,7 +584,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Supply.kicad_sch"
+		(property "Sheetfile" "Schematics/Supply.kicad_sch"
 			(at 15.24 36.1446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -631,7 +631,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Mux.kicad_sch"
+		(property "Sheetfile" "Schematics/Mux.kicad_sch"
 			(at 15.24 163.1446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -678,7 +678,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "TriangularSawtooth.kicad_sch"
+		(property "Sheetfile" "Schematics/TriangularSawtooth.kicad_sch"
 			(at 15.24 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
