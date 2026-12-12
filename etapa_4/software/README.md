@@ -14,6 +14,13 @@ Em seguida, a interface foi portada para LVGL, mantendo os drivers do LCD e do t
 
 O ponto de entrada configura o clock interno HSI com PLL para 168 MHz nominais, inicializa os seletores da PCI e a USART3, cria as tarefas e inicia o escalonador. O barramento APB1 opera a 42 MHz e o TIM6 recebe clock de 84 MHz. A Tabela 1 apresenta a divisão das tarefas. [1][3][5]
 
+A Figura 1 apresenta a partida, as chamadas feitas pelas tarefas e os periféricos responsáveis pela geração. As setas representam o fluxo de execução e configuração. As alterações são aplicadas no contexto da tarefa que chama signal_control. Depois da inicialização, SignalControl fica no ciclo de indicação pelo LD2.
+
+<p align="center">
+  <img src="../../images/Etapa04_FluxoTasks_Firmware.png" alt="Fluxo das tarefas SignalControl, SerialControl e Interface e sua relação com signal_control, TIM6, DAC e DMA" width="1000">
+</p>
+<p align="center"><em>Figura 1 — Organização da execução do firmware. As prioridades são 5 para SignalControl, 4 para SerialControl e 1 para Interface.</em></p>
+
 *Tabela 1 — Tarefas do firmware e prioridades relativas.*
 
 | Tarefa | Prioridade | Responsabilidade |
@@ -39,19 +46,19 @@ Depois da inicialização, o hardware mantém a geração por DMA ou interrupç�
 
 ### Interface e porte do LVGL
 
-O shield MCUFRIEND utiliza LCD RM68090 de 320 × 240 pixels, barramento paralelo de oito bits e touch resistivo. O LVGL desenha os controles em RGB565 e utiliza um buffer parcial de 24 linhas, com 15.360 bytes. A função `flush_display` envia a região renderizada ao LCD e libera o buffer após a transferência. O acesso ao barramento é realizado pelo processador. A Figura 1 apresenta a tela principal da versão final. [4][6]
+O shield MCUFRIEND utiliza LCD RM68090 de 320 × 240 pixels, barramento paralelo de oito bits e touch resistivo. O LVGL desenha os controles em RGB565 e utiliza um buffer parcial de 24 linhas, com 15.360 bytes. A função `flush_display` envia a região renderizada ao LCD e libera o buffer após a transferência. O acesso ao barramento é realizado pelo processador. A Figura 2 apresenta a tela principal da versão final. [4][6]
 
-> **Inserir imagem da Figura 1** — Tela principal do LVGL na NUCLEO-F756ZG, identificando a placa e o display utilizados.
+> **Inserir imagem da Figura 2** — Tela principal do LVGL na NUCLEO-F756ZG, identificando a placa e o display utilizados.
 
-*Figura 1 — Tela principal do gerador com seleção de onda e parâmetros de saída.*
+*Figura 2 — Tela principal do gerador com seleção de onda e parâmetros de saída.*
 
 A leitura do touch é consultada pelo LVGL a cada 10 ms. Os pinos compartilhados com o LCD são restaurados depois da leitura. Todas as chamadas do LVGL ficam na tarefa de interface, que executa seu tratador a cada 5 ms. Na adaptação para o Cortex-M7, o driver também passou a desbloquear o contador DWT e a conferir os pulsos de escrita pelo GPIO para preservar a temporização do LCD.
 
-Ao tocar em um parâmetro, o modelo guarda um valor provisório. O controle deslizante e os botões **+** e **−** alteram esse valor. **Salvar** chama a função correspondente de `signal_control` e encerra a edição quando o pedido é aceito. **Cancelar** recupera o valor anterior. A escolha da forma de onda é aplicada imediatamente e o ciclo de trabalho só fica habilitado para a quadrada. A Figura 2 ilustra a edição.
+Ao tocar em um parâmetro, o modelo guarda um valor provisório. O controle deslizante e os botões **+** e **−** alteram esse valor. **Salvar** chama a função correspondente de `signal_control` e encerra a edição quando o pedido é aceito. **Cancelar** recupera o valor anterior. A escolha da forma de onda é aplicada imediatamente e o ciclo de trabalho só fica habilitado para a quadrada. A Figura 3 ilustra a edição.
 
-> **Inserir imagem da Figura 2** — Edição de frequência, amplitude ou offset, com os controles Salvar e Cancelar visíveis.
+> **Inserir imagem da Figura 3** — Edição de frequência, amplitude ou offset, com os controles Salvar e Cancelar visíveis.
 
-*Figura 2 — Tela de edição de um parâmetro do gerador.*
+*Figura 3 — Tela de edição de um parâmetro do gerador.*
 
 ### Geração dos sinais
 
@@ -118,11 +125,11 @@ Na investigação da partida sem USB, o firmware recebeu uma espera inicial de 5
 
 ## Testes
 
-Os ensaios do projeto utilizaram o osciloscópio na saída final, o autoteste em PA4 e a serial para conferir os parâmetros. A Figura 3 fica reservada aos registros da saída após a integração. Cada captura deve identificar a forma de onda, os valores configurados, a placa utilizada, o ponto de medição e os valores medidos.
+Os ensaios do projeto utilizaram o osciloscópio na saída final, o autoteste em PA4 e a serial para conferir os parâmetros. A Figura 4 fica reservada aos registros da saída após a integração. Cada captura deve identificar a forma de onda, os valores configurados, a placa utilizada, o ponto de medição e os valores medidos.
 
-> **Inserir imagens da Figura 3** — Capturas da senoide, quadrada, triangular e dente de serra na saída final e comparação de offsets negativo, nulo e positivo.
+> **Inserir imagens da Figura 4** — Capturas da senoide, quadrada, triangular e dente de serra na saída final e comparação de offsets negativo, nulo e positivo.
 
-*Figura 3 — Formas de onda e ajustes de offset medidos após os circuitos analógicos.*
+*Figura 4 — Formas de onda e ajustes de offset medidos após os circuitos analógicos.*
 
 A Tabela 6 organiza os registros que completarão a documentação dos testes. O [roteiro de bancada](./function_generator_controller_lvgl_f756zg/teste_saidas_f756zg.txt) contém as configurações sugeridas e os campos de medição.
 
