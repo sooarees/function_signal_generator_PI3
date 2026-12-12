@@ -17,7 +17,9 @@ O ponto de entrada configura o clock interno HSI com PLL para 168 MHz nominais, 
 A Figura 1 apresenta a partida, as chamadas feitas pelas tarefas e os periféricos responsáveis pela geração. As setas representam o fluxo de execução e configuração. As alterações são aplicadas no contexto da tarefa que chama signal_control. Depois da inicialização, SignalControl fica no ciclo de indicação pelo LD2.
 
 <p align="center">
-  <img src="../../images/Etapa04_FluxoTasks_Firmware.png" alt="Fluxo das tarefas SignalControl, SerialControl e Interface e sua relação com signal_control, TIM6, DAC e DMA" width="1000">
+  <a href="../../images/Etapa04_FluxoTasks_Firmware.png">
+    <img src="../../images/Etapa04_FluxoTasks_Firmware.png" alt="Fluxo das tarefas SignalControl, SerialControl e Interface e sua relação com signal_control, TIM6, DAC e DMA" width="650">
+  </a>
 </p>
 <p align="center"><em>Figura 1 — Organização da execução do firmware. As prioridades são 5 para SignalControl, 4 para SerialControl e 1 para Interface.</em></p>
 

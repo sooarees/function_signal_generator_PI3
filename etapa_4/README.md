@@ -17,7 +17,9 @@ Na Etapa 3, o display já permitia configurar o gerador na NUCLEO-F439ZI. A inte
 A Figura 1 mostra como o código executa desde a partida. O FreeRTOS escalona três tarefas. SignalControl inicializa o gerador e depois alterna o LD2 a cada segundo. Interface atende o LVGL e o toque, enquanto SerialControl recebe os comandos do terminal. As duas chamam a camada signal_control para ajustar os parâmetros, com acesso coordenado por mutex. O DMA e as interrupções do TIM6 mantêm a geração durante as esperas das tarefas. Os módulos e suas responsabilidades estão na [documentação de software](./software/README.md#arquitetura-do-firmware). [3]
 
 <p align="center">
-  <img src="../images/Etapa04_FluxoTasks_Firmware.png" alt="Fluxo de execução desde main e o escalonador do FreeRTOS, com as três tarefas, o controle compartilhado e a geração por DMA ou interrupções" width="1000">
+  <a href="../images/Etapa04_FluxoTasks_Firmware.png">
+    <img src="../images/Etapa04_FluxoTasks_Firmware.png" alt="Fluxo de execução desde main e o escalonador do FreeRTOS, com as três tarefas, o controle compartilhado e a geração por DMA ou interrupções" width="650">
+  </a>
 </p>
 <p align="center"><em>Figura 1 — Fluxo de execução do firmware final na NUCLEO-F756ZG. A linha tracejada indica a inicialização realizada uma vez por SignalControl.</em></p>
 
