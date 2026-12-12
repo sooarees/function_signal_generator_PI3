@@ -1,0 +1,40 @@
+TESTE DE BANCADA - GERADOR F756ZG
+Osciloscopio em DC, saida sem carga. Preencha a coluna MEDIDO.
+Data: ____/____/______
+
+Forma            | Freq     | Amplit.   | Offset  | Duty   | Grandeza medida          | MEDIDO
+--------------------------------------------------------------------------------------------------------------
+
+1. SENOIDAL
+Senoidal         | 1 kHz    | 2,5 Vpp   | 0 V     | -      | Vpp                      | MEDIDO: ________
+Senoidal         | 1 kHz    | 2,5 Vpp   | 0 V     | -      | Frequencia               | MEDIDO: ________
+Senoidal         | 1 kHz    | 2,5 Vpp   | 0 V     | -      | Vmedio                   | MEDIDO: ________
+Senoidal         | 1 kHz    | 9,8 Vpp   | 0 V     | -      | Vpp (corte nos picos?)   | MEDIDO: ________
+Senoidal         | 20 kHz   | 2,5 Vpp   | 0 V     | -      | Vpp                      | MEDIDO: ________
+
+2. TRIANGULAR
+Triangular       | 10 Hz    | 2,5 Vpp   | 0 V     | -      | Vpp (C14)                | MEDIDO: ________
+Triangular       | 100 Hz   | 2,5 Vpp   | 0 V     | -      | Vpp (C15)                | MEDIDO: ________
+Triangular       | 1 kHz    | 2,5 Vpp   | 0 V     | -      | Vpp (C17)                | MEDIDO: ________
+Triangular       | 5 kHz    | 2,5 Vpp   | 0 V     | -      | Vpp (C18)                | MEDIDO: ________
+Triangular       | 20 kHz   | 2,5 Vpp   | 0 V     | -      | Vpp                      | MEDIDO: ________
+Triangular       | 1 kHz    | 1,0 Vpp   | 0 V     | -      | Vpp                      | MEDIDO: ________
+Triangular       | 1 kHz    | 8,0 Vpp   | 0 V     | -      | Vpp                      | MEDIDO: ________
+
+3. DENTE DE SERRA
+Dente de serra   | 100 Hz   | 2,5 Vpp   | 0 V     | -      | Vpp (descida limpa?)     | MEDIDO: ________
+Dente de serra   | 1 kHz    | 2,5 Vpp   | 0 V     | -      | Vpp (descida limpa?)     | MEDIDO: ________
+
+4. QUADRADA
+Quadrada         | 1 kHz    | 2,5 Vpp   | 0 V     | 50 %   | Vpp                      | MEDIDO: ________
+Quadrada         | 1 kHz    | 2,5 Vpp   | 0 V     | 50 %   | Duty                     | MEDIDO: ________
+Quadrada         | 1 kHz    | 2,5 Vpp   | 0 V     | 10 %   | Duty                     | MEDIDO: ________
+Quadrada         | 1 kHz    | 2,5 Vpp   | 0 V     | 90 %   | Duty                     | MEDIDO: ________
+
+5. OFFSET
+Senoidal         | 1 kHz    | 1,0 Vpp   | -5 V    | -      | Vmedio                   | MEDIDO: ________
+Senoidal         | 1 kHz    | 1,0 Vpp   | 0 V     | -      | Vmedio                   | MEDIDO: ________
+Senoidal         | 1 kHz    | 1,0 Vpp   | +5 V    | -      | Vmedio                   | MEDIDO: ________
+
+Observacoes:
+

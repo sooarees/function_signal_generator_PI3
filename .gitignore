@@ -56,3 +56,8 @@ dkms.conf
 
 # temporary Codex build and staging files
 .codex_tmp/
+
+# Etapa 4: publicar somente o firmware final e a documentacao de software
+/etapa_4/software/*
+!/etapa_4/software/README.md
+!/etapa_4/software/function_generator_controller_lvgl_f756zg/

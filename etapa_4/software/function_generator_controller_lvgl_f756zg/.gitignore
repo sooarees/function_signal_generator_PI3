@@ -1,0 +1,5 @@
+/Debug/
+/Release/
+/.cache/
+/.settings/language.settings.xml
+*.launch
