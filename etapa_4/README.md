@@ -131,8 +131,7 @@ Todas as uniões roscadas utilizam insertos de latão M3 instalados por termoins
 - **Tampa:** o lábio interno garante o alinhamento e o posicionamento relativo entre as peças. O lábio possui um alívio na região da extremidade da placa Nucleo, para evitar interferência (Figura 7).
 - **Fechamento:** 4 parafusos M3 inseridos pela face inferior da base, roscados em insertos na extremidade das colunas da tampa (Figura 8). Os furos possuem rebaixo (counterbore) de Ø6,5 × 3,5 mm, compatível com cabeça cilíndrica sextavado interno (DIN 912), panela ou cilíndrica com fenda.
 
-Com parafuso M3×8, o comprimento de engajamento no inserto é de aproximadamente 4,2 mm (≈ 1,4 × o diâmetro nominal), suficiente para a aplicação. Recomenda-se M3×10, que aproveita uma parcela maior do comprimento útil do inserto.
-
+Com parafuso M3×8, o comprimento de engajamento no inserto é de aproximadamente 4,2 mm (≈ 1,4 × o diâmetro nominal), suficiente para a aplicação.
 <p align="center">
   <a href="../images/10_base_fixacao_da_placa.png">
     <img src="../images/10_base_fixacao_da_placa.png" alt="Base sem a placa, com os 4 espaçadores e insertos" width="650">
